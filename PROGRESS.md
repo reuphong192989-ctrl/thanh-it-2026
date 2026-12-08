@@ -27,7 +27,7 @@ Header, footer và khối liên hệ lặp ở từng file: sửa thì sửa đ�
 ## Đợt 2: chức danh + video giới thiệu (nhánh `feat/intro-video`)
 - Chức danh: Trưởng phòng Marketing Louis Group.
 - Video `assets/tit-intro-v1.mp4` đặt cạnh mục "Về tôi" và ở đầu `/tit-agency`. Đổi video thì đổi tên file (cache 1 năm).
-- Chờ chủ dự án duyệt Preview rồi mới đẩy `main`.
+- Chủ dự án đã duyệt Preview (`57ea119`) và cho phép đưa lên production. Bản trước đợt này: `e01854a` (`dpl_7Qc8HRkUnmqRrxnnwwD3BEBmNDiM`).
 
 ## Backlog
 - Xin file vector (SVG) logo TIT; đang dùng PNG 1200×279 trích từ Brand Book.
