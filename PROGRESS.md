@@ -1,6 +1,6 @@
 # Tiến độ: TIT Agency MVP
 
-Nhánh `feat/tit-agency-mvp`. Đặc tả gốc: gói `TIT_Web_Handoff` (4 file .md + Brand Book PDF).
+Đã lên production 08/12/2026 (làm trên `feat/tit-agency-mvp`, đã fast-forward vào `main`). Đặc tả gốc: gói `TIT_Web_Handoff` (4 file .md + Brand Book PDF).
 
 ## Baseline / rollback
 - Production trước khi làm: commit `e72f3fa`, deployment `dpl_4jsJtz8S7xxeaXxPQpXuE7puEcRn`.
@@ -12,7 +12,7 @@ Trang: `index.html`, `tit-agency/index.html`, `tit-agency/coaching-ai.html`, `ti
 Header, footer và khối liên hệ lặp ở từng file: sửa thì sửa đủ 4 trang.
 
 ## Đã chốt
-- Chủ dự án chỉ cho phép làm tới Preview. Chưa được deploy production.
+- Chủ dự án đã duyệt Preview và cho phép đưa lên production (08/12/2026).
 - Nút "Đặt lịch" dẫn tới khối liên hệ (Zalo, điện thoại, Facebook). Không có form, không thu dữ liệu.
 - Không công bố giá, không thêm testimonial/số liệu mới.
 
@@ -21,12 +21,13 @@ Header, footer và khối liên hệ lặp ở từng file: sửa thì sửa đ�
 - [x] Kiểm thử local 360/390/768/1280/1440
 - [x] Kiểm thử Preview (commit `533d10f`, 08/12/2026): 0 lỗi
   https://thanh-it-2026-git-feat-tit-agency-mvp-taoanhdongnhat.vercel.app (cần đăng nhập Vercel)
-- [ ] Chủ dự án duyệt, rồi mới merge vào `main`
+- [x] Production `137ac26` (`dpl_2pmnnWRPi3KoJeZYBLusuLhzMFMt`), kiểm thử www.thanhit-tools.com: 0 lỗi
+- [ ] Chủ dự án bấm thử Zalo và gọi điện trên điện thoại thật
 
 ## Backlog
 - Xin file vector (SVG) logo TIT; đang dùng PNG 1200×279 trích từ Brand Book.
 - Ảnh OG riêng 1200×630 cho trang Agency (đang dùng `thanh-hero.jpg`).
 - Lỗi có sẵn: nhãn "PR" (`.ico.pr`) trùng class với thẻ prompt nên bị ẩn khi lọc prompt.
 - Xác nhận link YouTube `@laoticapybara` ở khối liên hệ.
-- `og:image` trỏ domain production; kiểm tra lại preview link sau khi lên production.
+- Kiểm tra ảnh xem trước khi chia sẻ link lên Facebook/Zalo; đo Lighthouse và độ tương phản.
 - Tracking, portfolio/case được phép đăng, blog.
