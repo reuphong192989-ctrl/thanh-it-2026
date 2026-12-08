@@ -19,7 +19,8 @@ Header, footer và khối liên hệ lặp ở từng file: sửa thì sửa đ�
 ## Trạng thái
 - [x] Trang chủ, 3 trang Agency, menu mobile, sitemap, robots
 - [x] Kiểm thử local 360/390/768/1280/1440
-- [ ] Kiểm thử Preview
+- [x] Kiểm thử Preview (commit `533d10f`, 08/12/2026): 0 lỗi
+  https://thanh-it-2026-git-feat-tit-agency-mvp-taoanhdongnhat.vercel.app (cần đăng nhập Vercel)
 - [ ] Chủ dự án duyệt, rồi mới merge vào `main`
 
 ## Backlog
