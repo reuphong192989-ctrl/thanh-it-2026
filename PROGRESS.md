@@ -24,6 +24,11 @@ Header, footer và khối liên hệ lặp ở từng file: sửa thì sửa đ�
 - [x] Production `137ac26` (`dpl_2pmnnWRPi3KoJeZYBLusuLhzMFMt`), kiểm thử www.thanhit-tools.com: 0 lỗi
 - [ ] Chủ dự án bấm thử Zalo và gọi điện trên điện thoại thật
 
+## Đợt 2: chức danh + video giới thiệu (nhánh `feat/intro-video`)
+- Chức danh: Trưởng phòng Marketing Louis Group.
+- Video `assets/tit-intro-v1.mp4` đặt cạnh mục "Về tôi" và ở đầu `/tit-agency`. Đổi video thì đổi tên file (cache 1 năm).
+- Chờ chủ dự án duyệt Preview rồi mới đẩy `main`.
+
 ## Backlog
 - Xin file vector (SVG) logo TIT; đang dùng PNG 1200×279 trích từ Brand Book.
 - Ảnh OG riêng 1200×630 cho trang Agency (đang dùng `thanh-hero.jpg`).
